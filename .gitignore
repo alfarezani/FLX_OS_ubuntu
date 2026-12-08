@@ -1,0 +1,10 @@
+*.iso
+*.md5
+*.img
+*.vdi
+*.vbox
+*.log
+source-disk/
+custom-root/
+custom-disk/
+backup-root/
